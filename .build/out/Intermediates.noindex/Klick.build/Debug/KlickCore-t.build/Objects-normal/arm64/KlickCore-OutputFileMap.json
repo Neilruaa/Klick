@@ -1,0 +1,79 @@
+{
+  "" : {
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.dia",
+    "emit-module-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary-emit-module.dia",
+    "pch" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.swiftdeps"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/LaunchAtLoginManager.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/MetronomeEngine.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/MetronomeTiming.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/MetronomeViewModel.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/Models.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/SoundSynthesizer.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/TapTempoCalculator.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator~partial.swiftmodule"
+  }
+}

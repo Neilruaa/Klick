@@ -1,0 +1,79 @@
+{
+  "" : {
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/Klick-primary.dia",
+    "emit-module-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/Klick-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/Klick-primary-emit-module.dia",
+    "pch" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/Klick-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/Klick-primary.swiftdeps"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/KlickApp.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/KlickApp~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/Views/BeatVisualizerView.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/BeatVisualizerView~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/Views/FooterControlsView.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/FooterControlsView~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/Views/MetronomePopoverView.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/MetronomePopoverView~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/Views/SoundAndSubdivisionView.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/SoundAndSubdivisionView~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/Views/TempoControlView.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TempoControlView~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Sources/Klick/Views/TimeSignatureView.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/Klick-p.build/Objects-normal/arm64/TimeSignatureView~partial.swiftmodule"
+  }
+}

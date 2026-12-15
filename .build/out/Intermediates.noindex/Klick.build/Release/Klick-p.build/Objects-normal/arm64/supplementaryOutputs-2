@@ -1,0 +1,11 @@
+{
+  "/Users/aurelien/Code/Klick/Sources/Klick/KlickApp.swift" : {
+    "abi-baseline-json" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick.abi.json",
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick-primary.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick-primary.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick-primary.dia",
+    "swiftdoc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick.swiftdoc",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick.swiftmodule",
+    "swiftsourceinfo" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/Klick-p.build/Objects-normal/arm64/Klick.swiftsourceinfo"
+  }
+}

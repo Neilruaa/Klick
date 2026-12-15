@@ -1,0 +1,10 @@
+Target dependency graph (4 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'KlickCore-product' in project 'Klick'
+➜ Explicit dependency on target 'Klick-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'Klick-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'KlickCore-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'KlickCore' in project 'Klick' (no dependencies)

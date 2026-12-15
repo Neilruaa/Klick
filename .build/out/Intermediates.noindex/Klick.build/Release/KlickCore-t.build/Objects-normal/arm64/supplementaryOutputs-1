@@ -1,0 +1,12 @@
+{
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/LaunchAtLoginManager.swift" : {
+    "abi-baseline-json" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore.abi.json",
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.dia",
+    "objc-header" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-Swift.h",
+    "swiftdoc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore.swiftdoc",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore.swiftmodule",
+    "swiftsourceinfo" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore.swiftsourceinfo"
+  }
+}

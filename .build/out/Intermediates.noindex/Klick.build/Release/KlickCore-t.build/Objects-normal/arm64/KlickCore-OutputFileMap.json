@@ -1,0 +1,46 @@
+{
+  "" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.dia",
+    "emit-module-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary-emit-module.dia",
+    "pch" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/KlickCore-primary.swiftdeps"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/LaunchAtLoginManager.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/LaunchAtLoginManager.o"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/MetronomeEngine.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeEngine.o"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/MetronomeTiming.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeTiming.o"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/MetronomeViewModel.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/MetronomeViewModel.o"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/Models.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/SoundSynthesizer.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/SoundSynthesizer.o"
+  },
+  "/Users/aurelien/Code/Klick/Sources/KlickCore/TapTempoCalculator.swift" : {
+    "index-unit-output-path" : "/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Release/KlickCore-t.build/Objects-normal/arm64/TapTempoCalculator.o"
+  }
+}

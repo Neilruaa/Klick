@@ -1,0 +1,14 @@
+Target dependency graph (5 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'KlickCoreTests-product' in project 'Klick'
+➜ Dependency on target 'KlickCoreTests-product' in project 'Klick' via transitive dependency through 'KlickCoreTests-test-runner'
+➜ Explicit dependency on target 'KlickCore-product' in project 'Klick'
+➜ Explicit dependency on target 'Klick-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'Klick-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'KlickCore-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'KlickCoreTests-product' in project 'Klick'
+➜ Explicit dependency on target 'KlickCore' in project 'Klick'
+Target 'KlickCore' in project 'Klick' (no dependencies)

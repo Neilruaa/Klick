@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/KlickCoreTests-primary.dia",
+    "emit-module-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/KlickCoreTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/KlickCoreTests-primary-emit-module.dia",
+    "pch" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/KlickCoreTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/KlickCoreTests-primary.swiftdeps"
+  },
+  "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Tests/KlickCoreTests/SoundSynthesizerTests.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SoundSynthesizerTests~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Tests/KlickCoreTests/SubdivisionTimingTests.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/SubdivisionTimingTests~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Tests/KlickCoreTests/TapTempoTests.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TapTempoTests~partial.swiftmodule"
+  },
+  "/Users/aurelien/Code/Klick/Tests/KlickCoreTests/TimingMathTests.swift" : {
+    "const-values" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.swiftconstvalues",
+    "dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.d",
+    "diagnostics" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.dia",
+    "index-unit-output-path" : "/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.o",
+    "llvm-bc" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.bc",
+    "object" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.o",
+    "swift-dependencies" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests.swiftdeps",
+    "swiftmodule" : "/Users/aurelien/Code/Klick/.build/out/Intermediates.noindex/Klick.build/Debug/KlickCoreTests-p.build/Objects-normal/arm64/TimingMathTests~partial.swiftmodule"
+  }
+}
